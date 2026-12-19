@@ -27,12 +27,13 @@ test('Complete SauceDemo End to End Flow Using Built-in Locators', async ({page}
     // // Verify cart page
 
     await expect(page.getByText('Your Cart', {exact: true})).toBeVisible()
+    await expect(page.getByText('Your Cart', {exact: true})).toBeVisible()
 
     await expect(page.getByText('Sauce Labs Backpack', {exact: true})).toBeVisible()
 
     await expect(page.getByText('Sauce Labs Bike Light', {exact: true})).toBeVisible()
 
-    // // Remove the product from Cart page
+    // // Remove the product from Cart pageE //
 
     await page.getByRole('button', {name: 'Remove'}).first().click()
 
