@@ -58,3 +58,5 @@ await expect(page).toHaveURL(/checkout-step-one/)
 })
 
 
+test("Purchase product without POM", async ({page})=>{
+})
