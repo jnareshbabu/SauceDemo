@@ -12,7 +12,7 @@ test('Verify SauceDemo Login Page', async ({page})=>{
 
     await loginPage.navigate();
     await expect(page).toHaveTitle('Swag Labs')
-    await expect(page).toHaveTitle('Swag Labs')
+    
     await loginPage.login("standard_user", "secret_sauce");
 
     
