@@ -17,6 +17,7 @@ test('Complete SauceDemo End to End Flow Using Built-in Locators', async ({page}
     await page.getByRole('button', {name: 'Add to cart'}).first().click()
 
     await page.getByRole('button', {name: 'Add to cart'}).nth(0).click()
+  
 
     // Verif cart count
 
@@ -27,7 +28,7 @@ test('Complete SauceDemo End to End Flow Using Built-in Locators', async ({page}
     // // Verify cart page
 
     await expect(page.getByText('Your Cart', {exact: true})).toBeVisible()
-    await expect(page.getByText('Your Cart', {exact: true})).toBeVisible()
+    
 
     await expect(page.getByText('Sauce Labs Backpack', {exact: true})).toBeVisible()
 
